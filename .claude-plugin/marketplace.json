@@ -5,6 +5,9 @@
   "owner": {
     "name": "chris-peterson"
   },
+  "allowCrossMarketplaceDependenciesOn": [
+    "claude-plugins-official"
+  ],
   "plugins": [
     {
       "name": "rig",
