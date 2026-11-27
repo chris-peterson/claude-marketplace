@@ -73,3 +73,7 @@ date,at,plugin,skills,rules,hooks,commands,agents,change
 2026-11-13,2026-11-13T16:29:35-08:00,fathom,6,0,0,0,0,+skill:slack
 2026-11-13,2026-11-13T19:00:49-08:00,rig,1,0,3,1,0,+hook:beacon-badge
 2026-11-16,2026-11-16T20:38:40Z,masthead,2,0,0,0,0,+skill:update-docs
+2026-11-19,2026-11-19T15:43:05-08:00,fathom,7,0,4,0,0,+skill:compact +hook:after-compact +hook:hooks +hook:pre-compact +hook:tack
+2026-11-26,2026-11-26T02:29:15Z,masthead,3,0,0,0,0,+skill:docs +skill:init-docs -skill:bootstrap
+2026-11-26,2026-11-26T07:12:11Z,rig,0,0,4,1,0,-skill:switch +hook:switch
+2026-11-27,2026-11-27T13:15:17-08:00,sextant,3,0,2,0,0,+hook:hooks +hook:ledger-signal
