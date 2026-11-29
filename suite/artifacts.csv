@@ -77,3 +77,4 @@ date,at,plugin,skills,rules,hooks,commands,agents,change
 2026-11-26,2026-11-26T02:29:15Z,masthead,3,0,0,0,0,+skill:docs +skill:init-docs -skill:bootstrap
 2026-11-26,2026-11-26T07:12:11Z,rig,0,0,4,1,0,-skill:switch +hook:switch
 2026-11-27,2026-11-27T13:15:17-08:00,sextant,3,0,2,0,0,+hook:hooks +hook:ledger-signal
+2026-11-29,2026-11-29T19:55:46Z,rig,0,0,3,1,0,-hook:beacon-badge
