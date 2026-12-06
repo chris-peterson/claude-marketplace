@@ -11,7 +11,7 @@
   "plugins": [
     {
       "name": "rig",
-      "description": "Switch Claude Code, or Grok Build, between named groups of plugins, and pin your local plugin checkouts in while you develop them.",
+      "description": "Switch Claude Code, Grok Build, or Codex between named groups of plugins, and pin your local plugin checkouts in while you develop them.",
       "author": {
         "name": "chris-peterson"
       },
@@ -76,7 +76,7 @@
     },
     {
       "name": "beacon",
-      "description": "At-a-glance awareness across concurrent Claude Code sessions: a Claude Code status line, a CLI and browser dashboard on any terminal, and painted iTerm2 chrome.",
+      "description": "At-a-glance awareness across concurrent Claude Code sessions: a status panel above the Claude Code prompt, a CLI and browser dashboard on any terminal, and painted iTerm2 chrome.",
       "author": {
         "name": "chris-peterson"
       },

@@ -78,3 +78,5 @@ date,at,plugin,skills,rules,hooks,commands,agents,change
 2026-11-26,2026-11-26T07:12:11Z,rig,0,0,4,1,0,-skill:switch +hook:switch
 2026-11-27,2026-11-27T13:15:17-08:00,sextant,3,0,2,0,0,+hook:hooks +hook:ledger-signal
 2026-11-29,2026-11-29T20:52:35Z,rig,0,0,3,1,0,-hook:beacon-badge
+2026-12-03,2026-12-03T10:17:02-08:00,rig,0,0,4,1,0,+hook:launched
+2026-12-06,2026-12-06T20:44:38Z,beacon,0,1,4,2,0,+hook:status-panel
