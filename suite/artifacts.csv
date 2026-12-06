@@ -81,3 +81,4 @@ date,at,plugin,skills,rules,hooks,commands,agents,change
 2026-12-03,2026-12-03T10:17:02-08:00,rig,0,0,4,1,0,+hook:launched
 2026-12-06,2026-12-06T20:44:38Z,beacon,0,1,4,2,0,+hook:status-panel
 2026-12-06,2026-12-06T20:54:31Z,lookout,3,2,2,0,0,+skill:learn +skill:rules +skill:unattended +rule:ask-is-not-a-confirmation +rule:avoid-compound-commands +hook:emit-rules +hook:hooks
+2026-12-06,2026-12-06T21:16:09Z,rig,0,0,5,2,0,+hook:grok-switch +command:rig
