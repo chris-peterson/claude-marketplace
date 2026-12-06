@@ -23,6 +23,7 @@ plugins:
   - rig
   - sonar
   - ClaudeWatch
+  - lookout
   - shipshape
   - tack
   - beacon
