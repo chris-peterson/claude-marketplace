@@ -49,6 +49,19 @@
       "homepage": "https://chris-peterson.github.io/ClaudeWatch/#/"
     },
     {
+      "name": "lookout",
+      "description": "Screens every shell command and every file Claude writes, before either lands. Blocks the dangerous, asks on anything that changes state.",
+      "author": {
+        "name": "chris-peterson"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/chris-peterson/lookout.git"
+      },
+      "category": "security",
+      "homepage": "https://chris-peterson.github.io/lookout/#/"
+    },
+    {
       "name": "shipshape",
       "description": "Know what's changing in your Claude Code harness and keep it current: every Claude Code upgrade handled, every plugin reconciled, updated, and pruned.",
       "author": {
