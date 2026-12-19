@@ -32,7 +32,7 @@ Launches Claude Code with a named set of plugins chosen for a kind of work. Pin 
 
 Searches everything a session can reach for what you're after: the files it has loaded, the ones they lead to, sibling repos, git history, links, and past transcripts. Shallow matches come back right away; deeper ones arrive when your next turn starts. In preview: no commands yet.
 
-### [ClaudeWatch](https://chris-peterson.github.io/ClaudeWatch/#/) — stay safe
+### [lookout](https://chris-peterson.github.io/lookout/#/) — stay safe
 
 Screens every shell command — and the code Claude writes to disk — before it runs, matching real patterns rather than naive prefixes, so reordered flags and chained commands don't slip past. Blocks the genuinely dangerous; asks before anything that changes state.
 

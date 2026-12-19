@@ -25,7 +25,7 @@ TARGET = ROOT / "docs" / "specs.json"
 # Anchored at line start, so mid-sentence cross-references (`(RES-02)`) don't match.
 REQ = re.compile(r"^\s*(?:[-*]\s+)?[`*\[]{1,3}([A-Z]{2,})-(\d+)[.\]`*]{1,3}\s+(.*)")
 # A markdown heading, any level. The leading `N.` / `N.N` section number (beacon,
-# ClaudeWatch) is stripped before matching a category shape.
+# lookout) is stripped before matching a category shape.
 HEADING = re.compile(r"^(#{2,6})\s+(.*?)\s*#*$")
 SECTION_NUM = re.compile(r"^\d+(?:\.\d+)*\.?\s+")
 # Pattern A: `PFX — Label` (em/en dash or hyphen). Pattern B: `Label (PFX)`.

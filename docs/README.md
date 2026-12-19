@@ -183,8 +183,8 @@
 .plugin-card.anchor-card:hover     { border-color: var(--red); }
 .plugin-card.beacon-card           { border-bottom-color: var(--cyan); }
 .plugin-card.beacon-card:hover     { border-color: var(--cyan); }
-.plugin-card.claudewatch-card      { border-bottom-color: var(--orange); grid-column: 1 / -1; }
-.plugin-card.claudewatch-card:hover{ border-color: var(--orange); }
+.plugin-card.lookout-card          { border-bottom-color: var(--orange); grid-column: 1 / -1; }
+.plugin-card.lookout-card:hover    { border-color: var(--orange); }
 .plugin-card.sextant-card          { border-bottom-color: var(--yellow); }
 .plugin-card.sextant-card:hover    { border-color: var(--yellow); }
 .plugin-card.tack-card             { border-bottom-color: var(--purple); }
@@ -224,10 +224,10 @@
       <span class="desc">Route-aware tracker for AI-assisted development</span>
     </div>
   </a>
-  <a class="plugin-card claudewatch-card" href="https://chris-peterson.github.io/ClaudeWatch/#/">
-    <img class="icon" src="https://chris-peterson.github.io/ClaudeWatch/favicon.svg" alt=""/>
+  <a class="plugin-card lookout-card" href="https://chris-peterson.github.io/lookout/#/">
+    <img class="icon" src="https://chris-peterson.github.io/lookout/favicon.svg" alt=""/>
     <div class="meta">
-      <span class="name">ClaudeWatch</span>
+      <span class="name">lookout</span>
       <span class="desc">Pre-tool-call command-safety hook</span>
     </div>
   </a>

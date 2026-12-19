@@ -6,7 +6,7 @@ The plugins in this marketplace cover distinct stages of a Claude Code session â
 
 | Plugin | Stage | Role |
 |---|---|---|
-| ClaudeWatch | Pre-tool-call | Gate Bash / Edit / Write against a deny/ask rule set |
+| lookout | Pre-tool-call | Gate Bash / Edit / Write against a deny/ask rule set |
 | tack | Inflight | Track routes, pivots, and linked deliverables across sessions |
 | beacon | Inflight | Paint iTerm2 badge + status bar so session state is glanceable |
 | sextant | Inflight | Audit `SPEC.md` coverage, scaffold candidate implementations, and graduate the winner |
@@ -17,7 +17,7 @@ The plugins in this marketplace cover distinct stages of a Claude Code session â
 ```mermaid
 %%{ init: { 'look': 'handDrawn' } }%%
 flowchart LR
-    Pre[Pre-tool-call] --> CW[ClaudeWatch]
+    Pre[Pre-tool-call] --> Lookout[lookout]
     Inflight[Inflight] --> Tack[tack]
     Inflight --> Beacon[beacon]
     Inflight --> Sextant[sextant]
@@ -29,7 +29,7 @@ flowchart LR
 
 ## How they interact
 
-- **ClaudeWatch** is independent. It runs as a `PreToolUse` hook and never reads from the other plugins.
+- **lookout** is independent. It runs as a `PreToolUse` hook and never reads from the other plugins.
 - **tack** maintains per-route state on disk (routes, tacks, links to MRs / PRs / pipelines). Other tools may read it, but tack itself has no dependencies on the rest.
 - **beacon** is the one plugin with a soft dependency on another: when the iTerm2 status bar's `â†—` button is clicked, beacon shells out to `tack` (if on `$PATH` and the route matches the current branch) to resolve the branch's CR/PR/issue URL. If `tack` is absent or has no match, beacon falls back to a plain branch URL or the project URL.
 - **sextant** operates against `SPEC.md` and the `implementations/` tree in your repo. It reads requirement IDs and implementation status, and on `impl-new` / `impl-select` writes directly to those trees. Independent of the other plugins.
