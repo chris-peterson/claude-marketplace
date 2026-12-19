@@ -21,11 +21,21 @@ PLURAL = {v: k for k, v in SINGULAR.items()}  # skill  -> skills
 
 
 def plugin_names() -> list[str]:
-    """The roster, read from plugins.yml rather than from the manifest this repo
-    publishes: CI regenerates that manifest, so a plugin added to the roster is
-    absent from it until the next deploy — and a local run would skip exactly
-    the plugin that was just added."""
-    return yaml.safe_load(ROSTER.read_text())["plugins"]
+    """The plugins the catalog shows, read from plugins.yml rather than from the
+    manifest this repo publishes: CI regenerates that manifest, so a plugin added
+    to the roster is absent from it until the next deploy — and a local run would
+    skip exactly the plugin that was just added.
+
+    An entry is a bare name or a mapping with a name; one marked `catalog: false`
+    is installable from the marketplace but has no card, growth band, or spec row,
+    so it is left out here. shipyard validates the entries' shape."""
+    names = []
+    for entry in yaml.safe_load(ROSTER.read_text())["plugins"]:
+        if isinstance(entry, str):
+            names.append(entry)
+        elif entry.get("catalog", True):
+            names.append(entry["name"])
+    return names
 
 
 def load_plugin(name: str) -> dict | None:

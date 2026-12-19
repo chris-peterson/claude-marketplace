@@ -190,6 +190,20 @@
       },
       "category": "documentation",
       "homepage": "https://chris-peterson.github.io/masthead/#/"
+    },
+    {
+      "name": "shipyard",
+      "description": "Skills for a marketplace of Claude Code plugins built with shipyard: list what bridge.ai ships, onboard a plugin, and see what it still lacks.",
+      "author": {
+        "name": "chris-peterson"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/chris-peterson/shipyard.git",
+        "path": "plugin"
+      },
+      "category": "development",
+      "homepage": "https://chris-peterson.github.io/shipyard/#/"
     }
   ]
 }

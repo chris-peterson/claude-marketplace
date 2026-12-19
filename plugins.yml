@@ -33,6 +33,12 @@ plugins:
   - sextant
   - fathom
   - masthead
+  # shipyard's plugin is for building the plugins above, so the marketplace
+  # installs it but the catalog page doesn't list it; it lives in the repo's
+  # plugin/ folder, beside the build tooling.
+  - name: shipyard
+    path: plugin
+    catalog: false
 
 # The rolling log of each plugin's named artifacts, which the growth view plots.
 artifacts: suite/artifacts.csv
