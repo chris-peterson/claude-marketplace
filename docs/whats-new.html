@@ -19,13 +19,14 @@
   :root{
     --abyss:light-dark(#f7f7f1,#191a21); --deep:light-dark(#efefe8,#21222c);
     --line:light-dark(#deded4,#2a2c38); --line-2:light-dark(#cfcfc4,#33364a);
-    --fg:var(--color-foreground); --muted:light-dark(#5a6896,#8e99bd);
-    --cyan:var(--color-cyan); --pink:var(--color-pink);
+    --fg:var(--color-foreground); --muted:light-dark(#4e5a82,#8e99bd);
+    /* the accents all carry text here, so they take the -strong steps */
+    --cyan:var(--color-cyan-strong); --pink:var(--color-pink-strong);
     --sea:light-dark(#e8e8e0,#282a36); --line-h:light-dark(#c9c9bd,#44475a);
-    --gold:light-dark(#a16207,#e3b341);
-    --green:var(--color-green); --red:var(--color-red);
-    --plan:var(--color-orange); --guard:var(--color-red); --orient:var(--color-purple);
-    --ship:var(--color-cyan); --chart:var(--color-pink); --build:var(--color-green);
+    --gold:light-dark(#845006,#e3b341);
+    --green:var(--color-green-strong); --red:var(--color-red-strong);
+    --plan:var(--color-orange-strong); --guard:var(--color-red-strong); --orient:var(--color-purple-strong);
+    --ship:var(--color-cyan-strong); --chart:var(--color-pink-strong); --build:var(--color-green-strong);
     --shadow-pop:light-dark(0 14px 40px rgba(40,42,54,.22),0 14px 40px rgba(0,0,0,.5));
     --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
     --disp:'Fraunces',Georgia,'Times New Roman',serif;
@@ -42,7 +43,7 @@
   .brand b{color:var(--cyan);font-weight:700}
   .brand .back{color:var(--muted);font-size:15px}
   .crumbs{display:flex;align-items:center;gap:9px;font-family:var(--mono);font-size:12.5px;color:var(--muted)}
-  .crumbs .sep{color:var(--line-2)} .crumbs .here{color:var(--fg)}
+  .crumbs .sep{color:var(--muted)} .crumbs .here{color:var(--fg)}
   .navleft{display:flex;align-items:center;gap:10px;min-width:0}
   .rss{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:12.5px;color:var(--muted);text-decoration:none}
   .rss:hover{color:var(--fg)}

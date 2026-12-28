@@ -16,17 +16,18 @@
 <style>
   :root{
     /* Same ground and same accents as the landing page, which takes them from
-       the family's tokens.css. */
+       the family's tokens.css. The accents all carry text here, so they take
+       the -strong steps. */
     --abyss:light-dark(#f7f7f1,#191a21); --deep:light-dark(#efefe8,#21222c);
     --sea:light-dark(#e8e8e0,#282a36); --hull:light-dark(#dcdcd2,#343746);
     --line-h:light-dark(#c9c9bd,#44475a);
-    --fg:var(--color-foreground); --muted:light-dark(#5a6896,#8e99bd);
+    --fg:var(--color-foreground); --muted:light-dark(#4e5a82,#8e99bd);
     --faint:light-dark(#8d94b0,#4b527a);
     --line:light-dark(#deded4,#2a2c38); --line-2:light-dark(#cfcfc4,#33364a);
-    --cyan:var(--color-cyan); --green:var(--color-green); --orange:var(--color-orange);
-    --pink:var(--color-pink); --purple:var(--color-purple); --red:var(--color-red);
+    --cyan:var(--color-cyan-strong); --green:var(--color-green-strong); --orange:var(--color-orange-strong);
+    --pink:var(--color-pink-strong); --purple:var(--color-purple-strong); --red:var(--color-red-strong);
     --yellow:var(--color-yellow);
-    --gold:light-dark(#a16207,#e3b341); --claude:light-dark(#c2410c,#d97757);
+    --gold:light-dark(#845006,#e3b341); --claude:light-dark(#a13d08,#d97757);
     /* one color per functional area (same mapping as the catalog) */
     --plan:var(--orange); --guard:var(--red); --orient:var(--purple); --ship:var(--cyan); --chart:var(--pink); --build:var(--green);
     --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
@@ -52,7 +53,7 @@
     white-space:nowrap;overflow:hidden}
   .crumbs a{color:var(--muted);text-decoration:none}
   .crumbs a:hover{color:var(--fg)}
-  .crumbs .sep{color:var(--line-h)}
+  .crumbs .sep{color:var(--muted)}
   .crumbs .here{color:var(--fg)}
 
   .wrap{max-width:1040px;margin:0 auto;padding:48px 22px 80px}
@@ -66,12 +67,12 @@
   /* --- the anatomy of one line: the page's single set piece --- */
   .anatomy{margin:34px 0 0;padding:24px 22px 18px;background:var(--deep);border:1px solid var(--line-2);border-radius:13px;overflow-x:auto}
   .parts{font-family:var(--mono);font-size:clamp(11px,2vw,15px);line-height:1.45;white-space:pre;min-width:min-content}
-  .parts .rule,.parts .caps{color:var(--faint)}
+  .parts .rule,.parts .caps{color:var(--muted)}
   .p-ns{color:var(--muted)}
   .p-who{color:var(--gold);font-weight:700}
   .p-what{color:var(--fg);font-weight:700}
   .p-body{color:var(--green)}
-  .gap{color:var(--line-h)}
+  .parts .gap{color:var(--muted)}
   .anatomy .note{margin:16px 0 0;color:var(--muted);font-size:13px;max-width:66ch}
   .anatomy .note code{font-family:var(--mono);font-size:.87em;color:var(--fg);background:var(--sea);border:1px solid var(--line-2);border-radius:4px;padding:.5px 4px}
 
@@ -94,7 +95,7 @@
   .fnode{cursor:pointer}
   .fnode rect{fill:var(--sea);stroke:color-mix(in srgb,var(--ac,var(--line-h)) 50%,transparent);stroke-width:1}
   .fnode .nlab{fill:var(--fg);font-size:12px;font-weight:500}
-  .fnode .nmeta{fill:var(--faint);font-size:10.5px}
+  .fnode .nmeta{fill:var(--muted);font-size:10.5px}
   svg.narrow .fnode .nlab{font-size:11px}
   svg.narrow .fnode .nmeta{font-size:9.5px}
   .fnode.none rect{fill:none;stroke:color-mix(in srgb,var(--red) 45%,transparent);stroke-dasharray:3 4}
@@ -121,7 +122,7 @@
     font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
     color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 45%,transparent)}
   .switches h2{margin:0;font-family:var(--body);font-size:15px;font-weight:600}
-  .switches h3{margin:20px 0 0;font-family:var(--mono);font-size:11.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+  .switches h3{margin:20px 0 0;font-family:var(--mono);font-size:11.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
   .switches .sub{margin:5px 0 0;color:var(--muted);font-size:13px;max-width:72ch}
   .switches .sub code,.roadmap code{font-family:var(--mono);font-size:.9em;color:var(--fg);white-space:nowrap}
   .switches .say{white-space:pre}
@@ -142,11 +143,11 @@
     box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 14%,transparent)}
   .searchbox svg{width:18px;height:18px;color:var(--muted);flex:none}
   #q{flex:1;background:none;border:0;outline:none;color:var(--fg);font-family:var(--mono);font-size:15px;padding:15px 0}
-  #q::placeholder{color:var(--faint)}
+  #q::placeholder{color:var(--muted)}
   .clear{background:none;border:0;color:var(--muted);cursor:pointer;font-size:19px;padding:4px 6px;display:none;line-height:1}
   .clear.on{display:block}
   .controls{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;align-items:center;font-family:var(--mono);font-size:11.5px}
-  .scope{color:var(--faint);letter-spacing:.08em;text-transform:uppercase;margin-right:2px}
+  .scope{color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-right:2px}
   .tog{color:var(--muted);background:var(--deep);border:1px solid var(--line-2);padding:6px 12px;border-radius:20px;
     cursor:pointer;user-select:none;display:inline-flex;align-items:center;gap:7px;font-family:inherit;font-size:inherit;transition:color .12s,border-color .12s,background .12s}
   .tog.on{color:var(--fg);border-color:color-mix(in srgb,var(--ac,var(--gold)) 45%,transparent);
@@ -180,20 +181,20 @@
   .say .k{color:var(--ac)}
   .say .fld{color:var(--fg)}
   .say .val{color:var(--green)}
-  .say .opt{color:var(--faint)}
+  .say .opt{color:var(--muted)}
 
   .when{margin:14px 0 0;font-size:13.5px;color:var(--fg);max-width:74ch}
 
   .fields{margin:15px 0 0;border-top:1px solid var(--line);padding-top:12px}
   .fld-row{display:grid;grid-template-columns:120px 150px 1fr;gap:12px;align-items:baseline;padding:4px 0;font-size:13px}
   .fld-row .fname{font-family:var(--mono);font-size:12.5px;color:var(--gold)}
-  .fld-row .ftype{font-family:var(--mono);font-size:11px;color:var(--faint);white-space:nowrap}
+  .fld-row .ftype{font-family:var(--mono);font-size:11px;color:var(--muted);white-space:nowrap}
   .fld-row .ftype em{font-style:normal;color:var(--orange)}
   .fld-row .fdesc{color:var(--muted)}
 
   .ends{margin:14px 0 0;border-top:1px solid var(--line);padding-top:11px}
   .end-row{display:grid;grid-template-columns:78px 1fr;gap:12px;align-items:baseline;padding:5px 0;font-size:13px}
-  .end-row .lab{font-family:var(--mono);font-size:11px;color:var(--faint)}
+  .end-row .lab{font-family:var(--mono);font-size:11px;color:var(--muted)}
   .end-row .who{font-family:var(--mono);font-size:12.5px;color:var(--fg)}
   .end-row .where{font-family:var(--mono);font-size:12px;color:var(--muted)}
   .end-row .why{color:var(--muted);display:block;margin-top:2px;max-width:74ch}
@@ -214,7 +215,7 @@
   .empty{padding:38px;text-align:center;color:var(--muted);font-family:var(--mono);font-size:13px;
     border:1px solid var(--line-2);border-radius:13px;margin-top:10px}
 
-  .footnote{margin-top:34px;font-family:var(--mono);font-size:11.5px;color:var(--faint);text-align:center;letter-spacing:.02em}
+  .footnote{margin-top:34px;font-family:var(--mono);font-size:11.5px;color:var(--muted);text-align:center;letter-spacing:.02em}
   .footnote a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
   .footnote a:hover{color:var(--fg)}
 

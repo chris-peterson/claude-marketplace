@@ -23,14 +23,14 @@
     --line-h:light-dark(#c9c9bd,#44475a);
     /* --muted meets WCAG AA (~5:1) on the panels of either scheme; --faint stays
        dim for decoration only. */
-    --fg:var(--color-foreground); --muted:light-dark(#5a6896,#8e99bd);
+    --fg:var(--color-foreground); --muted:light-dark(#4e5a82,#8e99bd);
     --faint:light-dark(#8d94b0,#4b527a);
     /* The accents are the family's, from tokens.css — one definition for the
        titlebar and the page under it. */
     --cyan:var(--color-cyan); --green:var(--color-green); --orange:var(--color-orange);
     --pink:var(--color-pink); --purple:var(--color-purple); --red:var(--color-red);
     --yellow:var(--color-yellow);
-    --gold:light-dark(#a16207,#e3b341); --claude:light-dark(#c2410c,#d97757);
+    --gold:light-dark(#845006,#e3b341); --claude:light-dark(#a13d08,#d97757);
     /* one color per functional area */
     --plan:var(--orange); --ship:var(--cyan); --guard:var(--red); --orient:var(--purple); --chart:var(--pink); --build:var(--green);
     --t-core:var(--green); --t-recommended:var(--green); --t-proving:var(--yellow);
@@ -67,7 +67,7 @@
     background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
   .wrap{position:relative;z-index:1;max-width:920px;margin:0 auto;padding:0 28px}
 
-  a{color:var(--cyan);text-decoration:none}
+  a{color:var(--color-cyan-strong);text-decoration:none}
   a:hover{text-decoration:underline;text-underline-offset:3px}
   code{font-family:var(--mono);font-size:.85em}
 
@@ -98,10 +98,10 @@
   .heromural:has(.grip:hover) .helm,.heromural.held .helm{opacity:.22}
   .herocontent{position:relative;z-index:1;max-width:62ch}
   @media(max-width:680px){.herowatermark{display:none}}
-  .eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--cyan);margin:0 0 18px}
+  .eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--color-cyan-strong);margin:0 0 18px}
   h1.title{font-family:var(--disp);font-optical-sizing:auto;font-weight:900;
     font-size:clamp(58px,12vw,138px);line-height:.84;letter-spacing:-.03em;margin:0;color:var(--fg)}
-  h1.title .ai{color:var(--cyan);font-style:italic;font-weight:500;text-shadow:0 0 34px var(--glow-title)}
+  h1.title .ai{color:var(--color-cyan-strong);font-style:italic;font-weight:500;text-shadow:0 0 34px var(--glow-title)}
   .tagline{font-family:var(--disp);font-style:italic;font-weight:400;
     font-size:clamp(20px,2.5vw,28px);line-height:1.3;color:var(--fg);max-width:40ch;margin:22px 0 0}
   .lede{margin:20px 0 0;max-width:62ch;color:var(--muted)}
@@ -109,7 +109,7 @@
   .lede .caveat{display:block;margin-top:.7em}
   .lede strong{color:var(--gold);font-weight:700;font-style:normal}
   .lede strong.claude{color:var(--claude)}
-  .tagline .cy{color:var(--cyan);font-style:italic}
+  .tagline .cy{color:var(--color-cyan-strong);font-style:italic}
   /* hero route — the capabilities as ordered stops on a course, in flow
      order; each stop deep-links to its catalog group. Blended into the hero
      (no card chrome); label and sub sit inline so the rows aren't narrow. */
@@ -131,7 +131,7 @@
   .toast .b a{color:var(--fg);text-decoration:underline;text-decoration-color:var(--line-h);text-underline-offset:2px}
   .toast .b a:hover{text-decoration-color:var(--chart)}
   .toast .acts{grid-column:2;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-top:6px;font-size:13.5px}
-  .toast .go{font-weight:600;color:var(--chart);text-decoration:none}
+  .toast .go{font-weight:600;color:var(--color-pink-strong);text-decoration:none}
   .toast .all{color:var(--muted);text-decoration:none}
   .toast .go:hover,.toast .all:hover{text-decoration:underline}
   .toast .all:hover{color:var(--fg)}
@@ -219,7 +219,7 @@
   .fgroup .ghead{display:flex;align-items:baseline;gap:13px;flex-wrap:wrap;margin:0 0 16px;
     padding-bottom:11px;border-bottom:1px solid color-mix(in srgb,var(--ac) 24%,transparent)}
   .fgroup .gtag{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;
-    color:var(--abyss);background:var(--ac);border-radius:5px;padding:3px 9px;font-weight:700}
+    color:var(--abyss);background:var(--ac-text);border-radius:5px;padding:3px 9px;font-weight:700}
   .fgroup a.gtag{text-decoration:none;cursor:pointer;transition:filter .2s}
   .fgroup a.gtag::after{content:"#";margin-left:7px;opacity:0;transition:opacity .2s}
   .fgroup a.gtag:hover{filter:brightness(1.12);text-decoration:none}
@@ -297,7 +297,7 @@
   .install .ibar .ttl{margin-left:8px;font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.06em}
   .install .ibody{padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .install .ibody code{font-family:var(--mono);font-size:13.5px;color:var(--fg);line-height:1.7}
-  .install .ibody .pr{color:var(--green)}
+  .install .ibody .pr{color:var(--color-green-strong)}
 
   /* copyable command — pinned full-width to the bottom of each card */
   .pacts{margin-top:auto;padding-top:16px}
@@ -319,7 +319,7 @@
   @container (width < 350px){ .ship .cmdcopy .cc-cmd{white-space:normal;font-size:11.5px} }
   .cmdcopy.solo .cc-ico{border-left:0;padding-left:0}
   .cmdcopy.done{border-color:color-mix(in srgb,var(--green) 55%,transparent)}
-  .cmdcopy.done .cc-ico{color:var(--green)}
+  .cmdcopy.done .cc-ico{color:var(--color-green-strong)}
   /* title = the card's primary CTA: favicon + name are one link out to the
      plugin's own doc site. The hover arrow marks it as leaving this page. */
   .pnamelink{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
@@ -333,7 +333,7 @@
   .ship .head .iconbtn:hover{color:var(--ac-text);text-decoration:none}
   .ship .head .iconbtn svg{display:block}
   .ship .head .anchorlink{margin-left:auto}
-  .ship .head .anchorlink.copied{color:var(--green)}
+  .ship .head .anchorlink.copied{color:var(--color-green-strong)}
 
 
   .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
@@ -385,7 +385,7 @@
   .donut-back{display:none;align-items:center;gap:6px;font-family:var(--mono);font-size:11px;letter-spacing:.04em;
     color:var(--muted);background:none;border:0;cursor:pointer;padding:0}
   .donut-back.show{display:inline-flex}
-  .donut-back:hover{color:var(--fg)}.donut-back .ar{color:var(--cyan)}
+  .donut-back:hover{color:var(--fg)}.donut-back .ar{color:var(--color-cyan-strong)}
   .dlegend{display:grid;gap:7px;width:100%}
   .dlegend .row{display:grid;grid-template-columns:13px 1fr auto;gap:9px;align-items:center;font-family:var(--mono);font-size:12px;color:var(--muted);cursor:help}
   .dlegend.clickable .row{cursor:pointer;border-radius:6px;padding:2px 6px;margin:0 -6px;transition:background .15s}
@@ -422,7 +422,7 @@
 
   /* ---------- changelog view ---------- */
   .cllinks{display:flex;flex-wrap:wrap;gap:6px 22px;margin:4px 0 0;font-size:14px}
-  .cllinks a{color:var(--cyan)}
+  .cllinks a{color:var(--color-cyan-strong)}
   .growthfold{margin-top:22px}
   .growthfold summary{cursor:pointer;width:max-content;font-family:var(--mono);font-size:11.5px;
     letter-spacing:.04em;color:var(--muted)}
@@ -459,7 +459,7 @@
   .sitefoot .fspecs:hover .arrow{transform:translateX(3px);color:var(--fg)}
   .sitefoot .fpages{display:flex;flex-wrap:wrap;gap:12px}
   .sitefoot .fmeta{display:flex;flex-direction:column;align-items:flex-end;gap:5px;
-    font-family:var(--mono);font-size:11.5px;color:var(--faint);letter-spacing:.04em}
+    font-family:var(--mono);font-size:11.5px;color:var(--muted);letter-spacing:.04em}
   .sitefoot .fmeta a{color:var(--muted)}
   .sitefoot .fmeta a:hover{color:var(--fg)}
 </style>
@@ -515,7 +515,7 @@
       <p class="tagline">Tools for navigating the uncharted waters of <span class="cy">AI-assisted software development</span>.</p>
       <p class="lede"><strong class="claude">Claude</strong> writes code faster than any of us are used to — a force multiplier increasing <b>speed</b> without scrutinizing <b>direction</b>.<span class="caveat">Despite this higher velocity — using AI does <b>NOT</b> shift accountability.</span></p>
       <div class="routecard">
-        <p class="lead"><b>bridge<span style="color:var(--cyan)">.ai</span></b> helps you:</p>
+        <p class="lead"><b>bridge<span style="color:var(--color-cyan-strong)">.ai</span></b> helps you:</p>
         <div class="stops">
           <a class="stop s-passage" href="#g-passage"><span class="node n-passage"></span><span class="txt"><span class="lab">plan ahead</span><span class="new">new</span><span class="sub">set up the harness, recall past lessons</span></span></a>
           <a class="stop s-safety" href="#g-safety"><span class="node n-safety"></span><span class="txt"><span class="lab">stay safe</span><span class="sub">screen risky commands</span></span></a>
